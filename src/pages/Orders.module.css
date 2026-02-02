@@ -1,0 +1,102 @@
+.page {
+  max-width: 900px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+}
+
+.primaryBtn {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.primaryBtn:hover {
+  color: white;
+  background: var(--accent-hover);
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.statusCompleted {
+  background: var(--success-bg);
+  color: #065f46;
+}
+
+.statusPending {
+  background: var(--warning-bg);
+  color: #92400e;
+}
+
+.statusCancelled {
+  background: var(--danger-bg);
+  color: #991b1b;
+}
+
+.loading,
+.empty {
+  color: var(--text-muted);
+  padding: 2rem 0;
+}
+
+.empty a {
+  margin-right: 0.5rem;
+}
+
+.error {
+  color: var(--danger);
+  padding: 1rem 0;
+}

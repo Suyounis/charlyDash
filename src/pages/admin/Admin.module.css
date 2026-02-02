@@ -1,0 +1,107 @@
+.page {
+  max-width: 800px;
+}
+
+.page h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.loading,
+.empty {
+  color: var(--text-muted);
+  padding: 2rem 0;
+}
+
+.error {
+  color: var(--danger);
+  padding: 1rem 0;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.cardImages {
+  margin-bottom: 1rem;
+}
+
+.cardMain {
+  margin-bottom: 0.75rem;
+}
+
+.cardMain strong {
+  margin-right: 0.25rem;
+}
+
+.desc {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.cardActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.notes {
+  flex: 1;
+  min-width: 160px;
+  padding: 0.4rem 0.6rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.approve {
+  padding: 0.4rem 0.75rem;
+  background: var(--success);
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.approve:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.reject {
+  padding: 0.4rem 0.75rem;
+  background: var(--danger);
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.reject:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.approve:disabled,
+.reject:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.docLink {
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+}
+
+.docLink:hover {
+  text-decoration: underline;
+}
